@@ -1,0 +1,18 @@
+{
+  "linkedin": {
+    "platform": "linkedin",
+    "timestamp": "2025-08-06T09:33:24.687450",
+    "success": true,
+    "count": 0,
+    "error": null,
+    "data": []
+  },
+  "internshala": {
+    "platform": "internshala",
+    "timestamp": "2025-08-06T09:34:18.606829",
+    "success": false,
+    "count": 0,
+    "error": "'NoneType' object has no attribute 'generate_embeddings_with_cohere'",
+    "data": []
+  }
+}

@@ -1,0 +1,1208 @@
+2025-08-06 12:22:18,018 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 12:22:18,018 - __main__ - INFO - ⏰ Started at: 2025-08-06T12:22:18.018154
+2025-08-06 12:22:18,018 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 12:22:18,034 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 12:22:18,034 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 12:22:21,708 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 12:22:21,709 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 12:22:25,216 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 12:22:25,216 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 12:22:25,216 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 12:22:25,216 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 12:22:25,216 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 12:22:25,666 - src.internship_bot - INFO - Resume loaded successfully. Found 11 skills
+2025-08-06 12:22:25,666 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 12:22:25,666 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 12:22:25,666 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 12:22:25,666 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 12:22:25,666 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 12:22:25,666 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 12:22:50,356 - __main__ - INFO - ⏰ Finished at: 2025-08-06T12:22:50.356580
+2025-08-06 12:24:06,458 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 12:24:06,459 - __main__ - INFO - ⏰ Started at: 2025-08-06T12:24:06.459201
+2025-08-06 12:24:06,459 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 12:24:06,476 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 12:24:06,476 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 12:24:09,847 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 12:24:09,848 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 12:24:12,844 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 12:24:12,844 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 12:24:12,844 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 12:24:12,844 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 12:24:12,844 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 12:24:13,273 - src.internship_bot - INFO - Resume loaded successfully. Found 11 skills
+2025-08-06 12:24:13,273 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 12:24:13,273 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 12:24:13,273 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 12:24:13,273 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 12:24:13,273 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 12:24:13,273 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 12:30:18,871 - __main__ - INFO - ⏰ Finished at: 2025-08-06T12:30:18.871186
+2025-08-06 12:54:37,341 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 12:54:37,341 - __main__ - INFO - ⏰ Started at: 2025-08-06T12:54:37.341570
+2025-08-06 12:54:37,341 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 12:54:37,438 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 12:54:37,438 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 12:54:41,145 - src.resume_parser - INFO - ✅ Sentence transformer loaded successfully
+2025-08-06 12:54:41,173 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 12:54:41,174 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 12:54:44,705 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 12:54:44,705 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 12:54:44,705 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 12:54:44,706 - src.internship_bot - INFO - Configured with Indeed: yarragollahariprasad@gmail.com
+2025-08-06 12:54:44,706 - src.internship_bot - INFO - 🤖 Multi-agent AI system initialized
+2025-08-06 12:54:44,706 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 12:54:44,706 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 12:54:44,763 - src.resume_parser - INFO - ✅ Extracted 2098 characters from PDF
+2025-08-06 12:54:44,763 - src.resume_parser - INFO - 🤖 Using multi-agent AI to parse resume...
+2025-08-06 12:54:45,992 - src.ai_agents - INFO - ✅ Resume parsed successfully with Groq
+2025-08-06 12:54:46,248 - src.resume_parser - INFO - ✅ Generated resume embedding
+2025-08-06 12:54:46,249 - src.resume_parser - INFO - ✅ Resume parsed successfully. Found 7 skills
+2025-08-06 12:54:46,249 - src.internship_bot - INFO - ✅ Resume loaded successfully. Found 7 skills
+2025-08-06 12:54:46,249 - src.internship_bot - INFO - 📋 Skills: Core Java, Firebase Firestore, HTML, CSS, JavaScript...
+2025-08-06 12:54:46,249 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 12:54:46,249 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 12:54:46,249 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 12:54:46,249 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 12:54:46,249 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 12:54:46,249 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 12:55:14,585 - __main__ - INFO - ⏰ Finished at: 2025-08-06T12:55:14.585091
+2025-08-06 12:59:04,006 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 12:59:04,006 - __main__ - INFO - ⏰ Started at: 2025-08-06T12:59:04.006795
+2025-08-06 12:59:04,006 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 12:59:04,059 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 12:59:04,059 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 12:59:07,664 - src.resume_parser - INFO - ✅ Sentence transformer loaded successfully
+2025-08-06 12:59:07,688 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 12:59:07,688 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 12:59:10,941 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 12:59:10,941 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 12:59:10,941 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 12:59:10,941 - src.internship_bot - INFO - Configured with Indeed: yarragollahariprasad@gmail.com
+2025-08-06 12:59:10,941 - src.internship_bot - INFO - 🤖 Multi-agent AI system initialized
+2025-08-06 12:59:10,941 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 12:59:10,941 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 12:59:10,994 - src.resume_parser - INFO - ✅ Extracted 2098 characters from PDF
+2025-08-06 12:59:10,994 - src.resume_parser - INFO - 🤖 Using multi-agent AI to parse resume...
+2025-08-06 12:59:12,337 - src.ai_agents - INFO - ✅ Resume parsed successfully with Groq
+2025-08-06 12:59:12,571 - src.resume_parser - INFO - ✅ Generated resume embedding
+2025-08-06 12:59:12,572 - src.resume_parser - INFO - ✅ Resume parsed successfully. Found 7 skills
+2025-08-06 12:59:12,572 - src.internship_bot - INFO - ✅ Resume loaded successfully. Found 7 skills
+2025-08-06 12:59:12,572 - src.internship_bot - INFO - 📋 Skills: Core Java, Firebase Firestore, HTML, CSS, JavaScript...
+2025-08-06 12:59:12,572 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 12:59:12,572 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 12:59:12,572 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 12:59:12,572 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 12:59:12,572 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 12:59:12,573 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 13:50:57,574 - __main__ - INFO - ⏰ Finished at: 2025-08-06T13:50:57.574195
+2025-08-06 13:50:57,974 - asyncio - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2025-08-06 13:53:34,897 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 13:53:34,897 - __main__ - INFO - ⏰ Started at: 2025-08-06T13:53:34.897860
+2025-08-06 13:53:34,897 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 13:53:34,955 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 13:53:34,955 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 13:53:38,396 - src.resume_parser - INFO - ✅ Sentence transformer loaded successfully
+2025-08-06 13:53:38,422 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 13:53:38,422 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 13:53:41,537 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 13:53:41,537 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 13:53:41,537 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 13:53:41,537 - src.internship_bot - INFO - Configured with Indeed: yarragollahariprasad@gmail.com
+2025-08-06 13:53:41,537 - src.internship_bot - INFO - 🤖 Multi-agent AI system initialized
+2025-08-06 13:53:41,537 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 13:53:41,537 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 13:53:41,592 - src.resume_parser - INFO - ✅ Extracted 2098 characters from PDF
+2025-08-06 13:53:41,592 - src.resume_parser - INFO - 🤖 Using multi-agent AI to parse resume...
+2025-08-06 13:53:42,919 - src.ai_agents - INFO - ✅ Resume parsed successfully with Groq
+2025-08-06 13:53:43,160 - src.resume_parser - INFO - ✅ Generated resume embedding
+2025-08-06 13:53:43,160 - src.resume_parser - INFO - ✅ Resume parsed successfully. Found 7 skills
+2025-08-06 13:53:43,161 - src.internship_bot - INFO - ✅ Resume loaded successfully. Found 7 skills
+2025-08-06 13:53:43,161 - src.internship_bot - INFO - 📋 Skills: Core Java, Firebase Firestore, HTML, CSS, JavaScript...
+2025-08-06 13:53:43,161 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 13:53:43,161 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 13:53:43,161 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 13:53:43,161 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 13:53:43,161 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 13:53:43,161 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 13:53:53,785 - __main__ - INFO - ⏰ Finished at: 2025-08-06T13:53:53.785001
+2025-08-06 14:02:55,290 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 14:02:55,291 - __main__ - INFO - ⏰ Started at: 2025-08-06T14:02:55.291063
+2025-08-06 14:02:55,291 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 14:02:55,346 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:02:55,346 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:02:59,470 - src.resume_parser - INFO - ✅ Sentence transformer loaded successfully
+2025-08-06 14:02:59,496 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:02:59,496 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:03:02,655 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 14:03:02,656 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 14:03:02,656 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 14:03:02,656 - src.internship_bot - INFO - Configured with Indeed: yarragollahariprasad@gmail.com
+2025-08-06 14:03:02,656 - src.internship_bot - INFO - 🤖 Multi-agent AI system initialized
+2025-08-06 14:03:02,656 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:03:02,656 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:03:02,707 - src.resume_parser - INFO - ✅ Extracted 2098 characters from PDF
+2025-08-06 14:03:02,707 - src.resume_parser - INFO - 🤖 Using multi-agent AI to parse resume...
+2025-08-06 14:03:03,936 - src.ai_agents - INFO - ✅ Resume parsed successfully with Groq
+2025-08-06 14:03:04,436 - src.resume_parser - INFO - ✅ Generated resume embedding
+2025-08-06 14:03:04,438 - src.resume_parser - INFO - ✅ Resume parsed successfully. Found 7 skills
+2025-08-06 14:03:04,438 - src.internship_bot - INFO - ✅ Resume loaded successfully. Found 7 skills
+2025-08-06 14:03:04,438 - src.internship_bot - INFO - 📋 Skills: Core Java, Firebase Firestore, HTML, CSS, JavaScript...
+2025-08-06 14:03:04,438 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 14:03:04,438 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 14:03:04,438 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 14:03:04,438 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 14:03:04,438 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 14:03:04,438 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 14:04:24,263 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:24,301 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:24,302 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:24,613 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:24,621 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:24,622 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:24,978 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:24,988 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:24,988 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:25,389 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:25,399 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:25,399 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:25,799 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:25,808 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:25,808 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:26,473 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:26,483 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:26,483 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:26,822 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:26,832 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:26,832 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:27,151 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:27,163 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:27,163 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:27,479 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:27,493 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:27,493 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:27,794 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:27,804 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:27,804 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:28,124 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:28,139 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:28,139 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:28,451 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:28,464 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:28,464 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:28,777 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:28,790 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:28,790 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:29,099 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:29,113 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:29,113 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:29,483 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:29,492 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:29,493 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:29,998 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:30,008 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:30,009 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:30,474 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:30,485 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:30,486 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:30,917 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:30,926 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:30,926 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:31,235 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:31,246 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:31,247 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:31,635 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:31,644 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:31,644 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:31,938 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:31,950 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:31,950 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:32,265 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:32,277 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:32,277 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:32,583 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:32,593 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:32,593 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:32,966 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:32,975 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:32,975 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:33,375 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:33,384 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:33,384 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:33,693 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:33,705 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:33,705 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:34,016 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:34,029 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:34,029 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:34,399 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:34,408 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:34,409 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:34,809 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:34,818 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:34,818 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:35,221 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:35,231 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:35,231 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:35,540 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:35,550 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:35,550 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:35,936 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:35,947 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:35,948 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:36,242 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:36,254 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:36,255 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:36,551 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:36,565 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:36,565 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:37,240 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:37,253 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:37,253 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:37,573 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:37,582 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:37,582 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:37,877 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:37,889 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:37,890 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:38,195 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:38,206 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:38,207 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:38,506 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:38,518 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:38,519 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:04:38,812 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:04:38,828 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:04:38,829 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:56,628 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:56,647 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:56,648 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:57,035 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:57,040 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:57,041 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:57,430 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:57,442 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:57,443 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:57,811 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:57,821 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:57,822 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:58,128 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:58,139 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:58,139 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:58,446 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:58,459 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:58,460 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:58,888 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:58,898 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:58,898 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:59,198 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:59,231 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:59,232 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:05:59,693 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:05:59,702 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:05:59,703 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:00,006 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:00,010 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:00,011 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:00,449 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:00,464 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:00,464 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:00,869 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:00,885 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:00,886 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:01,247 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:01,256 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:01,257 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:01,690 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:01,704 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:01,705 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:02,018 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:02,029 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:02,030 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:02,365 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:02,374 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:02,374 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:02,679 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:02,691 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:02,691 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:03,106 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:03,120 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:03,121 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:03,428 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:03,439 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:03,439 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:03,753 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:03,766 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:03,767 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:04,225 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:04,234 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:04,234 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:04,737 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:04,760 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:04,760 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:05,068 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:05,078 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:05,078 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:05,377 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:05,387 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:05,387 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:05,743 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:05,755 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:05,755 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:06,065 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:06,075 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:06,075 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:06,383 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:06,397 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:06,397 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:06,697 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:06,710 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:06,711 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:07,016 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:07,028 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:07,028 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:07,488 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:07,497 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:07,497 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:07,811 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:07,816 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:07,816 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:08,205 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:08,213 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:08,214 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:08,716 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:08,727 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:08,727 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:09,053 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:09,063 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:09,064 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:09,369 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:09,378 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:09,379 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:09,689 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:09,698 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:09,699 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:10,060 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:10,069 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:10,069 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:10,788 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:10,797 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:10,797 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:11,183 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:11,192 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:11,192 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:11,537 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:06:11,545 - src.ai_agents - INFO - ✅ Generated 1 embeddings with Cohere
+2025-08-06 14:06:11,545 - src.ai_agents - ERROR - ❌ Error calculating similarity: shapes (384,) and (1024,) not aligned: 384 (dim 0) != 1024 (dim 0)
+2025-08-06 14:06:19,075 - __main__ - INFO - ⏰ Finished at: 2025-08-06T14:06:19.075180
+2025-08-06 14:11:41,855 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 14:11:41,856 - __main__ - INFO - ⏰ Started at: 2025-08-06T14:11:41.856123
+2025-08-06 14:11:41,856 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 14:11:41,912 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:11:41,912 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:11:46,655 - src.resume_parser - INFO - ✅ Sentence transformer loaded successfully
+2025-08-06 14:11:46,681 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:11:46,681 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:11:49,866 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 14:11:49,868 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 14:11:49,868 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 14:11:49,868 - src.internship_bot - INFO - Configured with Indeed: yarragollahariprasad@gmail.com
+2025-08-06 14:11:49,868 - src.internship_bot - INFO - 🤖 Multi-agent AI system initialized
+2025-08-06 14:11:49,868 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:11:49,868 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:11:49,922 - src.resume_parser - INFO - ✅ Extracted 2098 characters from PDF
+2025-08-06 14:11:49,922 - src.resume_parser - INFO - 🤖 Using multi-agent AI to parse resume...
+2025-08-06 14:13:06,370 - src.ai_agents - INFO - ✅ Resume parsed successfully with Groq
+2025-08-06 14:13:06,917 - src.resume_parser - INFO - ✅ Generated resume embedding
+2025-08-06 14:13:06,918 - src.resume_parser - INFO - ✅ Resume parsed successfully. Found 7 skills
+2025-08-06 14:13:06,918 - src.internship_bot - INFO - ✅ Resume loaded successfully. Found 7 skills
+2025-08-06 14:13:06,918 - src.internship_bot - INFO - 📋 Skills: Core Java, Firebase Firestore, HTML, CSS, JavaScript...
+2025-08-06 14:13:06,918 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 14:13:06,918 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 14:13:06,918 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 14:13:06,918 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 14:13:06,918 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 14:13:06,918 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 14:14:20,957 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:14:21,013 - src.internship_bot - ERROR - Error in full cycle: ❌ Embedding dimension mismatch. Cannot proceed.
+2025-08-06 14:14:21,013 - __main__ - INFO - 📊 Automation Results:
+2025-08-06 14:14:21,013 - __main__ - INFO -    - Scraped Internships: 0
+2025-08-06 14:14:21,013 - __main__ - INFO -    - Evaluated Internships: 0
+2025-08-06 14:14:21,013 - __main__ - INFO -    - Recommended Internships: 0
+2025-08-06 14:14:21,013 - __main__ - INFO -    - Applications Made: 0
+2025-08-06 14:14:21,013 - __main__ - INFO -    - Successful Applications: 0
+2025-08-06 14:14:21,013 - __main__ - INFO -    - Failed Applications: 0
+2025-08-06 14:14:21,013 - __main__ - WARNING - ⚠️ Errors encountered: 1
+2025-08-06 14:14:21,013 - __main__ - ERROR -    - Cycle error: ❌ Embedding dimension mismatch. Cannot proceed.
+2025-08-06 14:14:21,013 - __main__ - INFO - 📈 Total Applications Tracked: 0
+2025-08-06 14:14:21,013 - __main__ - INFO - ✅ Successful: 0
+2025-08-06 14:14:21,013 - __main__ - INFO - ❌ Failed: 0
+2025-08-06 14:14:21,013 - __main__ - INFO - ✅ Automation cycle completed successfully
+2025-08-06 14:14:21,013 - __main__ - INFO - ⏰ Finished at: 2025-08-06T14:14:21.013622
+2025-08-06 14:21:19,144 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 14:21:19,144 - __main__ - INFO - ⏰ Started at: 2025-08-06T14:21:19.144779
+2025-08-06 14:21:19,144 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 14:21:19,196 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:21:19,196 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:21:22,566 - src.resume_parser - INFO - ✅ Sentence transformer loaded successfully
+2025-08-06 14:21:22,625 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:21:22,626 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:21:25,815 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 14:21:25,815 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 14:21:25,815 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 14:21:25,815 - src.internship_bot - INFO - Configured with Indeed: yarragollahariprasad@gmail.com
+2025-08-06 14:21:25,815 - src.internship_bot - INFO - 🤖 Multi-agent AI system initialized
+2025-08-06 14:21:25,815 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:21:25,815 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:21:25,868 - src.resume_parser - INFO - ✅ Extracted 2098 characters from PDF
+2025-08-06 14:21:25,868 - src.resume_parser - INFO - 🤖 Using multi-agent AI to parse resume...
+2025-08-06 14:21:27,302 - src.ai_agents - INFO - ✅ Resume parsed successfully with Groq
+2025-08-06 14:21:27,548 - src.resume_parser - INFO - ✅ Generated resume embedding
+2025-08-06 14:21:27,549 - src.resume_parser - INFO - ✅ Resume parsed successfully. Found 7 skills
+2025-08-06 14:21:27,549 - src.internship_bot - INFO - ✅ Resume loaded successfully. Found 7 skills
+2025-08-06 14:21:27,549 - src.internship_bot - INFO - 📋 Skills: Core Java, Firebase Firestore, HTML, CSS, JavaScript...
+2025-08-06 14:21:27,549 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 14:21:27,549 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 14:21:27,549 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 14:21:27,549 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 14:21:27,549 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 14:21:27,549 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 14:22:45,308 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:45,327 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:45,705 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:45,712 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:46,117 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:46,128 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:46,746 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:46,757 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:47,078 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:47,089 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:47,451 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:47,460 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:47,782 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:47,797 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:48,167 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:48,198 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:48,514 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:48,529 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:48,883 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:48,894 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:49,230 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:49,238 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:49,550 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:49,565 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:49,880 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:49,894 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:50,199 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:50,211 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:50,510 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:50,524 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:50,930 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:50,941 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:51,238 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:51,250 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:51,569 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:51,577 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:51,874 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:51,885 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:52,183 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:52,192 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:52,496 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:52,508 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:52,813 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:52,827 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:53,144 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:53,156 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:53,459 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:53,470 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:53,771 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:53,776 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:54,094 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:54,106 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:54,416 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:54,427 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:54,750 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:54,759 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:55,063 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:22:55,070 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:22:55,166 - __main__ - INFO - ⏰ Finished at: 2025-08-06T14:22:55.165945
+2025-08-06 14:22:55,368 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:34:54,365 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 14:34:54,366 - __main__ - INFO - ⏰ Started at: 2025-08-06T14:34:54.366114
+2025-08-06 14:34:54,366 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 14:34:54,439 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:34:54,439 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:35:00,552 - src.resume_parser - INFO - ✅ Sentence transformer loaded successfully
+2025-08-06 14:35:00,583 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:35:00,583 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:35:05,136 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 14:35:05,136 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 14:35:05,136 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 14:35:05,136 - src.internship_bot - INFO - Configured with Indeed: yarragollahariprasad@gmail.com
+2025-08-06 14:35:05,136 - src.internship_bot - INFO - 🤖 Multi-agent AI system initialized
+2025-08-06 14:35:05,136 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:35:05,136 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:35:05,186 - src.resume_parser - INFO - ✅ Extracted 2098 characters from PDF
+2025-08-06 14:35:05,186 - src.resume_parser - INFO - 🤖 Using multi-agent AI to parse resume...
+2025-08-06 14:35:06,669 - src.ai_agents - INFO - ✅ Resume parsed successfully with Groq
+2025-08-06 14:35:06,984 - src.resume_parser - INFO - ✅ Generated resume embedding
+2025-08-06 14:35:06,985 - src.resume_parser - INFO - ✅ Resume parsed successfully. Found 7 skills
+2025-08-06 14:35:06,985 - src.internship_bot - INFO - ✅ Resume loaded successfully. Found 7 skills
+2025-08-06 14:35:06,985 - src.internship_bot - INFO - 📋 Skills: Core Java, Firebase Firestore, HTML, CSS, JavaScript...
+2025-08-06 14:35:06,985 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 14:35:06,985 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 14:35:06,985 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 14:35:06,985 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 14:35:06,985 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 14:35:06,985 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 14:35:36,966 - __main__ - INFO - ⏰ Finished at: 2025-08-06T14:35:36.966152
+2025-08-06 14:35:37,315 - asyncio - ERROR - Future exception was never retrieved
+future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
+playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
+2025-08-06 14:37:50,654 - __main__ - INFO - 🤖 Starting automated internship application cycle
+2025-08-06 14:37:50,654 - __main__ - INFO - ⏰ Started at: 2025-08-06T14:37:50.654943
+2025-08-06 14:37:50,654 - __main__ - INFO - 📋 Initializing Internship Bot...
+2025-08-06 14:37:50,720 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:37:50,720 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:37:55,906 - src.resume_parser - INFO - ✅ Sentence transformer loaded successfully
+2025-08-06 14:37:55,940 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: mps
+2025-08-06 14:37:55,941 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-08-06 14:38:00,492 - src.internship_bot - INFO - Internship Bot initialized successfully
+2025-08-06 14:38:00,492 - src.internship_bot - INFO - Configured with LinkedIn: yarragollahariprasad@gmail.com
+2025-08-06 14:38:00,492 - src.internship_bot - INFO - Configured with Internshala: yarragollahariprasad@gmail.com
+2025-08-06 14:38:00,492 - src.internship_bot - INFO - Configured with Indeed: yarragollahariprasad@gmail.com
+2025-08-06 14:38:00,492 - src.internship_bot - INFO - 🤖 Multi-agent AI system initialized
+2025-08-06 14:38:00,492 - __main__ - INFO - 📄 Loading resume: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:38:00,492 - src.internship_bot - INFO - Loading resume from: YARRAGOLLAHARIPRASAD Resume.pdf
+2025-08-06 14:38:00,547 - src.resume_parser - INFO - ✅ Extracted 2098 characters from PDF
+2025-08-06 14:38:00,547 - src.resume_parser - INFO - 🤖 Using multi-agent AI to parse resume...
+2025-08-06 14:38:02,917 - src.ai_agents - INFO - ✅ Resume parsed successfully with Groq
+2025-08-06 14:38:03,144 - src.resume_parser - INFO - ✅ Generated resume embedding
+2025-08-06 14:38:03,145 - src.resume_parser - INFO - ✅ Resume parsed successfully. Found 7 skills
+2025-08-06 14:38:03,145 - src.internship_bot - INFO - ✅ Resume loaded successfully. Found 7 skills
+2025-08-06 14:38:03,145 - src.internship_bot - INFO - 📋 Skills: Core Java, Firebase Firestore, HTML, CSS, JavaScript...
+2025-08-06 14:38:03,145 - __main__ - INFO - 🔍 Using keywords: ['internship', 'software', 'data', 'engineering', 'development']...
+2025-08-06 14:38:03,145 - __main__ - INFO - 📍 Location: Remote
+2025-08-06 14:38:03,145 - __main__ - INFO - 🚀 Starting full application cycle...
+2025-08-06 14:38:03,145 - src.internship_bot - INFO - Starting full internship application cycle
+2025-08-06 14:38:03,145 - src.internship_bot - INFO - Step 1: Scraping internships
+2025-08-06 14:38:03,145 - src.internship_bot - INFO - Starting internship scraping for keywords: ['internship', 'software', 'data', 'engineering', 'development', 'python', 'javascript', 'react', 'node', 'machine learning', 'frontend', 'backend', 'full stack', 'web development', 'programming', 'computer science', 'information technology', 'software engineering', 'data science', 'artificial intelligence', 'mobile development', 'cloud computing', 'cybersecurity', 'database', 'devops']
+2025-08-06 14:39:28,205 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:28,228 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:28,228 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:28,615 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:28,624 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:28,624 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:28,975 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:28,979 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:28,979 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:29,335 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:29,344 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:29,344 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:29,696 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:29,704 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:29,704 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:30,069 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:30,083 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:30,083 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:30,418 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:30,426 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:30,426 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:30,865 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:30,887 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:30,888 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:31,225 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:31,242 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:31,242 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:31,585 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:31,593 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:31,593 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:31,945 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:31,954 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:31,954 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:32,305 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:32,316 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:32,316 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:32,627 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:32,672 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:32,673 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:33,028 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:33,050 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:33,051 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:33,389 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:33,414 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:33,415 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:33,745 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:33,761 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:33,761 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:34,105 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:34,111 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:34,111 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:34,465 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:34,474 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:34,474 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:34,824 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:34,830 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:34,830 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:35,185 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:35,189 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:35,189 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:35,512 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:35,549 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:35,549 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:35,871 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:35,908 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:35,908 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:36,445 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:36,449 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:36,449 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:36,807 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:36,813 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:36,813 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:37,168 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:37,180 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:37,181 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:37,527 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:37,544 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:37,544 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:37,886 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:37,893 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:37,893 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:38,245 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:38,251 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:38,251 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:38,605 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:38,614 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:38,614 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:38,971 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:38,982 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:38,983 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:39,328 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:39,339 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:39,339 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:39,685 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:39,690 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:39,691 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:40,046 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:40,061 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:40,061 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:40,406 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:40,418 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:40,418 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:40,767 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:40,772 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:40,772 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:41,125 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:41,135 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:41,135 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:41,520 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:41,538 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:41,539 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:41,878 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:41,933 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:41,933 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:42,260 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:42,304 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:42,304 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:39:42,655 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:39:42,659 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:39:42,659 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:54,198 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:54,246 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:54,246 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:54,591 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:54,609 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:54,609 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:54,916 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:54,935 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:54,935 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:55,255 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:55,273 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:55,273 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:55,592 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:55,612 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:55,612 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:55,917 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:55,936 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:55,936 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:56,251 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:56,265 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:56,265 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:56,587 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:56,616 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:56,616 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:56,935 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:56,955 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:56,955 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:57,267 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:57,281 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:57,282 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:57,590 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:57,609 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:57,609 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:57,919 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:57,937 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:57,937 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:58,253 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:58,268 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:58,269 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:58,575 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:58,594 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:58,594 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:58,918 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:58,937 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:58,937 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:59,260 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:59,277 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:59,277 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:59,588 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:59,602 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:59,602 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:40:59,929 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:40:59,949 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:40:59,949 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:00,261 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:00,278 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:00,278 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:00,587 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:00,605 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:00,605 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:00,923 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:00,939 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:00,939 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:01,247 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:01,262 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:01,262 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:01,567 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:01,582 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:01,582 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:01,901 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:01,946 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:01,946 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:02,297 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:02,300 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:02,300 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:02,632 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:02,646 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:02,647 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:02,957 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:02,978 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:02,978 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:03,287 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:03,305 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:03,305 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:03,811 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:03,820 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:03,820 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:04,153 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:04,175 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:04,176 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:04,502 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:04,523 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:04,523 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:04,939 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:04,950 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:04,950 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:05,282 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:05,296 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:05,296 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:05,643 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:05,664 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:05,664 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:06,066 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:06,077 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:06,077 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:06,578 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:06,589 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:06,589 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:07,032 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:07,050 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:07,050 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:07,381 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:07,402 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:07,402 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:07,744 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:07,770 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:07,770 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:41:08,114 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:41:08,125 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:41:08,125 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:24,605 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:24,664 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:24,665 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:25,040 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:25,055 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:25,055 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:25,375 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:25,393 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:25,393 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:25,706 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:25,720 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:25,720 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:26,030 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:26,045 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:26,046 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:26,363 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:26,383 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:26,383 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:26,698 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:26,716 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:26,717 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:27,031 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:27,050 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:27,050 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:27,352 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:27,382 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:27,382 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:27,715 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:27,736 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:27,736 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:28,055 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:28,068 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:28,068 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:28,386 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:28,407 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:28,407 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:28,746 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:28,764 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:28,764 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:29,119 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:29,134 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:29,134 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:29,455 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:29,477 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:29,477 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:29,792 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:29,806 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:29,806 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:30,110 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:30,130 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:30,130 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:30,461 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:30,480 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:30,480 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:31,057 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:31,063 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:31,063 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:31,438 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:31,458 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:31,458 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:31,810 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:31,836 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:31,836 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:32,162 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:32,171 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:32,171 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:32,501 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:32,522 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:32,522 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:32,864 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:32,868 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:32,868 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:33,185 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:33,228 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:33,228 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:33,541 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:33,556 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:33,556 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:33,884 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:33,898 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:33,898 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:34,219 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:34,230 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:34,230 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:34,958 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:34,980 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:34,980 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:35,746 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:35,769 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:35,769 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:36,280 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:36,298 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:36,298 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:36,613 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:36,636 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:36,636 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:36,959 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:37,027 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:37,027 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:37,351 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:37,377 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:37,377 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:37,723 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:37,737 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:37,737 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:38,156 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:38,179 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:38,179 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:38,543 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:38,549 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:38,549 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:38,906 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:38,924 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:38,924 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:39,256 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:39,273 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:39,273 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:42:39,678 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:42:39,684 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:42:39,685 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:52,761 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:52,781 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:52,781 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:53,130 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:53,145 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:53,145 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:53,492 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:53,528 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:53,528 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:53,896 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:53,911 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:53,911 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:54,267 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:54,289 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:54,289 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:54,661 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:54,678 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:54,678 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:55,050 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:55,068 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:55,069 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:55,470 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:55,483 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:55,483 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:55,828 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:55,844 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:55,844 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:56,187 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:56,212 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:56,213 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:56,564 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:56,578 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:56,578 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:56,922 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:56,936 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:56,937 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:57,294 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:57,308 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:57,308 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:57,652 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:57,694 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:57,695 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:58,070 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:58,080 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:58,080 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:58,438 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:58,456 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:58,456 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:58,817 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:58,834 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:58,834 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:59,192 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:59,207 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:59,207 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:59,575 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:59,594 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:59,594 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:43:59,960 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:43:59,982 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:43:59,982 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:00,338 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:00,353 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:00,353 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:00,714 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:00,755 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:00,755 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:01,120 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:01,141 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:01,141 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:01,494 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:01,521 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:01,521 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:01,898 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:01,921 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:01,921 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:02,266 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:02,286 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:02,286 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:02,644 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:02,668 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:02,668 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:03,051 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:03,070 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:03,070 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:03,426 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:03,455 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:03,455 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:03,814 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:03,832 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:03,832 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:04,376 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:04,422 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:04,423 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:04,776 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:04,793 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:04,793 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:05,170 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:05,187 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:05,187 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:05,618 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:05,629 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:05,630 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:06,003 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:06,012 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:06,012 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:06,361 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:06,381 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:06,381 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:06,798 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:06,820 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:06,820 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:07,182 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:07,204 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:07,204 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:07,572 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:07,627 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:07,628 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:07,986 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:08,006 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:08,006 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:08,398 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:08,405 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:08,405 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:08,742 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:08,767 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:08,767 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:09,149 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:09,154 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:09,154 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:09,512 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:09,531 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:09,531 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:44:09,930 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:44:09,961 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:44:09,961 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:29,540 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:29,562 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:29,562 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:30,172 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:30,192 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:30,192 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:31,308 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:31,326 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:31,326 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:32,968 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:32,986 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:32,986 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:33,923 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:33,947 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:33,947 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:34,508 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:34,527 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:34,530 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:34,894 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:34,917 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:34,917 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:35,262 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:35,281 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:35,281 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:35,598 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:35,622 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:35,622 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:35,977 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:35,995 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:35,995 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:36,314 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:36,332 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:36,332 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:36,640 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:36,664 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:36,665 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:36,972 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:36,990 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:36,991 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:37,352 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:37,381 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:37,382 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:37,695 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:37,716 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:37,716 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:38,044 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:38,059 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:38,059 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:38,369 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:38,394 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:38,394 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:38,714 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:38,739 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:38,739 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:39,081 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:39,103 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:39,103 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:39,524 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:39,545 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:39,545 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:39,855 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:39,879 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:39,880 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:40,220 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:40,245 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:40,245 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:40,554 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:40,572 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:40,572 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:40,895 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:40,917 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:40,917 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:41,236 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:41,259 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:41,259 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:41,573 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:41,605 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:41,606 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:41,982 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:42,002 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:42,002 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:42,316 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:42,352 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:42,352 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:42,706 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:42,727 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:42,727 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:43,040 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:43,063 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:43,063 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:43,751 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:43,790 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:43,790 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:44,140 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:44,164 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:44,164 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:44,479 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:44,491 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:44,492 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:44,814 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:44,838 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:44,838 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:45,211 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:45,221 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:45,221 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:45,586 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:45,605 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:45,605 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:45,926 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:45,946 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:45,947 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:46,297 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:46,317 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:46,317 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:46,680 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:46,705 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:46,706 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:45:47,049 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:45:47,070 - src.ai_agents - INFO - ✅ Generated 1 Cohere embeddings with dimension 1024
+2025-08-06 14:45:47,071 - src.ai_agents - ERROR - ❌ Embedding dimension mismatch: resume=384, job=1024
+2025-08-06 14:47:07,584 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-08-06 14:47:07,640 - __main__ - INFO - ⏰ Finished at: 2025-08-06T14:47:07.640015

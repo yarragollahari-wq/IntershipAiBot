@@ -1,0 +1,107 @@
+2025-08-06 14:54:49,430 - __main__ - INFO - 🚀 Starting internship scraper test
+2025-08-06 14:54:49,458 - __main__ - INFO - 🔍 Starting scraping process...
+2025-08-06 14:54:49,458 - src.internship_scraper - INFO - 🔍 Starting scrape: Linkedin
+2025-08-06 14:55:33,666 - src.internship_scraper - INFO - ✅ Completed scrape: Linkedin (found 0 internships)
+2025-08-06 14:55:41,624 - src.internship_scraper - INFO - 🔍 Starting scrape: Internshala
+2025-08-06 14:55:41,625 - src.internship_scraper - ERROR - ❌ Failed to scrape internshala: JobScraper.scrape_internshala_internships() got an unexpected keyword argument 'location'
+Traceback (most recent call last):
+  File "/Users/hariprasad/Downloads/NEWAI/src/internship_scraper.py", line 113, in scrape_platform
+    scraped_data = method_map[platform](
+        keywords=self.config.keywords,
+        location=self.config.location
+    )
+TypeError: JobScraper.scrape_internshala_internships() got an unexpected keyword argument 'location'
+2025-08-06 14:55:41,630 - __main__ - INFO - 💾 Saving results...
+2025-08-06 14:55:41,632 - __main__ - ERROR - ❌ Test failed: asdict() should be called on dataclass instances
+Traceback (most recent call last):
+  File "/Users/hariprasad/Downloads/NEWAI/test_scraper.py", line 47, in test_internship_scraper
+    scraper.save_results("test_results")
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/Users/hariprasad/Downloads/NEWAI/src/internship_scraper.py", line 181, in save_results
+    json.dump({k: asdict(v) for k, v in self.results.items()}, f, indent=2)
+                  ~~~~~~^^^
+  File "/opt/homebrew/Cellar/python@3.13/3.13.2/Frameworks/Python.framework/Versions/3.13/lib/python3.13/dataclasses.py", line 1358, in asdict
+    raise TypeError("asdict() should be called on dataclass instances")
+TypeError: asdict() should be called on dataclass instances
+2025-08-06 15:03:24,663 - __main__ - INFO - 🚀 Starting internship scraper test
+2025-08-06 15:03:24,687 - __main__ - INFO - 🔍 Starting scraping process...
+2025-08-06 15:03:24,687 - src.internship_scraper - INFO - 🔍 Starting scrape: Linkedin
+2025-08-06 15:04:08,900 - src.internship_scraper - INFO - ✅ Completed scrape: Linkedin (found 0 internships)
+2025-08-06 15:04:18,605 - src.internship_scraper - INFO - 🔍 Starting scrape: Internshala
+2025-08-06 15:05:32,158 - src.internship_scraper - ERROR - ❌ Failed to scrape internshala: 'NoneType' object has no attribute 'generate_embeddings_with_cohere'
+Traceback (most recent call last):
+  File "/Users/hariprasad/Downloads/NEWAI/src/internship_scraper.py", line 127, in scrape_platform
+    scraped_data = method(**method_args)
+  File "/Users/hariprasad/Downloads/NEWAI/src/job_scraper.py", line 359, in scrape_internshala_internships
+    filtered_jobs = self.filter_jobs(jobs, keywords, resume_embedding, ai_agents)
+  File "/Users/hariprasad/Downloads/NEWAI/src/job_scraper.py", line 96, in filter_jobs
+    job_emb = ai_agents.generate_embeddings_with_cohere([job['description']])[0]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'generate_embeddings_with_cohere'
+2025-08-06 15:05:32,159 - __main__ - INFO - 💾 Saving results...
+2025-08-06 15:05:32,160 - src.internship_scraper - INFO - 💾 Saved combined results to test_results/combined_results_20250806_093532.json
+2025-08-06 15:05:32,160 - __main__ - INFO - ✅ Test completed successfully! Found 0 internships in total.
+2025-08-06 15:05:32,160 - __main__ - INFO - ✅ Linkedin: 0 internships
+2025-08-06 15:05:32,160 - __main__ - INFO - ❌ Internshala: 0 internships
+2025-08-06 15:05:32,160 - __main__ - ERROR - Error in internshala: 'NoneType' object has no attribute 'generate_embeddings_with_cohere'
+2025-08-06 15:15:07,986 - __main__ - INFO - 🚀 Starting internship scraper test
+2025-08-06 15:15:08,022 - __main__ - INFO - 🔍 Starting scraping process...
+2025-08-06 15:15:08,022 - src.internship_scraper - INFO - 🔍 Starting scrape: Linkedin
+2025-08-06 15:15:08,022 - src.internship_scraper - ERROR - ❌ Failed to scrape linkedin: JobScraper.scrape_linkedin_internships() got an unexpected keyword argument 'ai_agents'
+Traceback (most recent call last):
+  File "/Users/hariprasad/Downloads/NEWAI/src/internship_scraper.py", line 140, in scrape_platform
+    scraped_data = method_map[platform](**method_args)
+TypeError: JobScraper.scrape_linkedin_internships() got an unexpected keyword argument 'ai_agents'
+2025-08-06 15:15:15,017 - src.internship_scraper - INFO - 🔍 Starting scrape: Internshala
+2025-08-06 16:01:35,771 - src.internship_scraper - ERROR - ❌ Failed to scrape internshala: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://internshala.com/internship/detail/work-from-home-wordpress-development-internship-at-brand-signage-prints1751892617", waiting until "load"
+Traceback (most recent call last):
+  File "/Users/hariprasad/Downloads/NEWAI/src/internship_scraper.py", line 140, in scrape_platform
+    scraped_data = method_map[platform](**method_args)
+  File "/Users/hariprasad/Downloads/NEWAI/src/job_scraper.py", line 362, in scrape_internshala_internships
+    page.goto(job['link'])
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "/Users/hariprasad/Downloads/NEWAI/venv/lib/python3.13/site-packages/playwright/sync_api/_generated.py", line 9019, in goto
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.goto(
+        ^^^^^^^^^^^^^^^^^^^^
+            url=url, timeout=timeout, waitUntil=wait_until, referer=referer
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "/Users/hariprasad/Downloads/NEWAI/venv/lib/python3.13/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "/Users/hariprasad/Downloads/NEWAI/venv/lib/python3.13/site-packages/playwright/_impl/_page.py", line 556, in goto
+    return await self._main_frame.goto(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hariprasad/Downloads/NEWAI/venv/lib/python3.13/site-packages/playwright/_impl/_frame.py", line 153, in goto
+    await self._channel.send(
+        "goto", self._navigation_timeout, locals_to_params(locals())
+    )
+  File "/Users/hariprasad/Downloads/NEWAI/venv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "/Users/hariprasad/Downloads/NEWAI/venv/lib/python3.13/site-packages/playwright/_impl/_connection.py", line 558, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.TimeoutError: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://internshala.com/internship/detail/work-from-home-wordpress-development-internship-at-brand-signage-prints1751892617", waiting until "load"
+
+2025-08-06 16:01:35,779 - __main__ - INFO - 💾 Saving results...
+2025-08-06 16:01:35,780 - src.internship_scraper - INFO - 💾 Saved combined results to test_results/combined_results_20250806_103135.json
+2025-08-06 16:01:35,782 - __main__ - INFO - ✅ Test completed successfully! Found 0 internships in total.
+2025-08-06 16:01:35,782 - __main__ - INFO - ❌ Linkedin: 0 internships
+2025-08-06 16:01:35,782 - __main__ - ERROR - Error in linkedin: JobScraper.scrape_linkedin_internships() got an unexpected keyword argument 'ai_agents'
+2025-08-06 16:01:35,782 - __main__ - INFO - ❌ Internshala: 0 internships
+2025-08-06 16:01:35,782 - __main__ - ERROR - Error in internshala: Page.goto: Timeout 30000ms exceeded.
+Call log:
+  - navigating to "https://internshala.com/internship/detail/work-from-home-wordpress-development-internship-at-brand-signage-prints1751892617", waiting until "load"
+

@@ -1,0 +1,8 @@
+{
+  "platform": "internshala",
+  "timestamp": "2025-08-06T09:34:18.606829",
+  "success": false,
+  "count": 0,
+  "error": "'NoneType' object has no attribute 'generate_embeddings_with_cohere'",
+  "data": []
+}

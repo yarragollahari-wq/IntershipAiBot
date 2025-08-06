@@ -1,0 +1,8 @@
+{
+  "platform": "linkedin",
+  "timestamp": "2025-08-06T09:45:08.022314",
+  "success": false,
+  "count": 0,
+  "error": "JobScraper.scrape_linkedin_internships() got an unexpected keyword argument 'ai_agents'",
+  "data": []
+}

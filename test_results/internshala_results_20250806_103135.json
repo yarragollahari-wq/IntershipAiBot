@@ -1,0 +1,8 @@
+{
+  "platform": "internshala",
+  "timestamp": "2025-08-06T09:45:15.018680",
+  "success": false,
+  "count": 0,
+  "error": "Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://internshala.com/internship/detail/work-from-home-wordpress-development-internship-at-brand-signage-prints1751892617\", waiting until \"load\"\n",
+  "data": []
+}
